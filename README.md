@@ -1,5 +1,7 @@
 # Student Management System
 
+[![Python unit tests](https://github.com/jaykumar-analyst/Student-Management-System/actions/workflows/tests.yml/badge.svg)](https://github.com/jaykumar-analyst/Student-Management-System/actions/workflows/tests.yml)
+
 A menu-driven command-line application built with Python to manage student records, subject marks, individual results, and class-level reports.
 
 ## Features
