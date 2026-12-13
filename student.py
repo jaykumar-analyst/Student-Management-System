@@ -310,7 +310,7 @@ def run_update_student():
             elif choice == "4":
 
                 while True:
-                    city = input("Enter New City: ").strip().title()
+                    city = validators.validate_city(input("Enter New City: "))
 
                     if not city:
                         print("Error: City cannot be empty.")
@@ -420,6 +420,7 @@ def add_marks():
 
                     if marks is not None:
                         student["marks"][subject] = marks
+                        student["result"] = {}
                         break
 
             print("\n[✓] Marks added successfully.")
