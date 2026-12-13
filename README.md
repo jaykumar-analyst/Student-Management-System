@@ -71,7 +71,7 @@ Student records are saved locally as JSON in `data/students.txt`. The data folde
 <details>
 <summary>Automated tests: 8 passed on GitHub Actions</summary>
 
-The workflow ran `python -m unittest -v` with Python 3.12 and passed all 8 automated tests. [View the successful workflow run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49086998828).
+The workflow ran `python -m unittest -v` with Python 3.12 and passed all 8 automated tests. [View the successful workflow run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49087108441).
 
 </details>
 
