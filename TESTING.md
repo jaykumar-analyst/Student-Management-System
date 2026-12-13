@@ -49,7 +49,7 @@ The automated test file is `test_student_management.py`.
 
 ## Verification status
 
-- Automated tests: **8 passed** on GitHub Actions using Python 3.12 (`python -m unittest -v`). [View the successful workflow run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49086998828).
+- Automated tests: **8 passed** on GitHub Actions using Python 3.12 (`python -m unittest -v`). [View the successful workflow run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49087108441).
 - Manual checklist: pending user verification. The automated tests do not exercise every interactive menu and file save/load scenario.
 
 Use sample records during testing. Back up any existing `data/students.txt` before testing save/load behaviour.
