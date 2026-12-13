@@ -1,32 +1,26 @@
 # Student Management System
 
-A menu-driven Student Management System built with Python. The application helps manage student records, academic marks, individual results, and class reports through a simple command-line interface.
-
-## Project Overview
-
-This project demonstrates how Python can be used to build a modular, file-based student management application. Student information and academic records can be managed through the application menu and saved locally in JSON format.
+A menu-driven command-line application built with Python to manage student records, subject marks, individual results, and class-level reports.
 
 ## Features
 
-- Add student records with input validation and unique student IDs.
-- View all registered student records.
-- Search students by ID, name, city, or course.
-- Update student details.
-- Delete student records with confirmation.
+- Register students with unique IDs and validated personal details.
+- View, search, update, and delete student records.
+- Search by student ID, name, city, or course.
 - Enter marks for Python, SQL, Excel, Power BI, and Statistics.
-- Generate an individual student's total, percentage, and pass/fail status.
-- Generate class reports with average, highest, and lowest percentages.
-- Display class summaries, including student counts, cities, courses, and genders.
-- Save and load student records using local JSON-based file storage.
+- Validate marks within the 0–100 range.
+- Generate an individual result with total, percentage, and pass/fail status.
+- Require marks for all five subjects before generating a result.
+- Generate a class performance report and a student demographic summary.
+- Save and load records locally using JSON file storage.
 
-## Technologies Used
+## Technologies
 
 - Python 3
-- JSON
-- File handling
-- Functions and modules
-- Input validation
-- Exception handling
+- JSON and file handling
+- Functions and modular programming
+- Input validation and exception handling
+- Python `unittest`
 
 ## Project Structure
 
@@ -38,72 +32,42 @@ Student-Management-System/
 ├── result.py
 ├── report.py
 ├── file_manager.py
+├── test_student_management.py
 ├── README.md
 └── TESTING.md
 ```
 
-## File Description
+## Run the Application
 
-| File | Description |
-|---|---|
-| `main.py` | Main menu and application flow |
-| `student.py` | Student record operations and marks entry |
-| `validators.py` | Input validation functions |
-| `result.py` | Individual result calculations |
-| `report.py` | Class reports and summaries |
-| `file_manager.py` | Saving and loading student data |
-| `TESTING.md` | Manual testing checklist and test status |
-
-## Requirements
-
-- Python 3.x
-- No third-party packages are required.
-
-## How to Run
-
-1. Download or clone this repository.
-2. Open a terminal in the `Student-Management-System` folder.
-3. Run the application:
+1. Install Python 3.
+2. Clone or download this repository.
+3. Open a terminal in the project folder.
+4. Run:
 
 ```bash
 python main.py
 ```
 
-4. Follow the on-screen menu options.
+No third-party packages are required.
+
+## Run Automated Tests
+
+Run the unit tests from the project folder:
+
+```bash
+python -m unittest -v
+```
+
+The tests cover city validation, marks validation, complete and incomplete marks, and pass/fail calculations.
 
 ## Data Storage
 
-The application saves student records locally in JSON format at:
+Student records are saved locally as JSON in `data/students.txt`. The data folder and file are created when the Save Data menu option is used. The file is local runtime data and is not included in the repository.
 
-```text
-data/students.txt
-```
+## Testing Status
 
-The data file is created locally when the application saves records. Use the application's save and load menu options to manage stored data.
-
-## Testing
-
-The project includes a separate [TESTING.md](TESTING.md) checklist with 17 test cases covering student registration, validation, record management, marks and results, reports, and data storage.
-
-**Testing status:** The developer has previously run the application successfully. The current GitHub version has not yet been re-tested, so the checklist remains to be verified against this version.
+Automated test cases have been added. They still need to be executed against the current downloaded project version; no passing test result is claimed yet. See [TESTING.md](TESTING.md) for the verification checklist.
 
 ## Learning Outcomes
 
-This project demonstrates practical use of:
-
-- Modular Python programming
-- Functions and separation of responsibilities
-- Input validation and exception handling
-- JSON data handling
-- File read/write operations
-- Building a menu-driven command-line application
-
-## Project Status
-
-- Core application files: organized in the project folder.
-- Project documentation: README and testing checklist prepared.
-- Current-version testing: pending.
-
----
-
-**Developed as a Python programming project.**
+This project demonstrates modular Python development, input validation, exception handling, structured data management, JSON persistence, and basic result/report calculations.
