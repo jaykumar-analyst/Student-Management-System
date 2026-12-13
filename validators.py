@@ -52,3 +52,13 @@ def validate_gender(gender_str):
 
     print("ValidationError: Gender must be Male or Female.")
     return None
+#======================city validation function=============================
+def validate_city(city_str):
+    cleaned = city_str.strip()
+    if not cleaned:
+        print("ValidationError: City cannot be empty.")
+        return None
+    if any(char.isdigit() for char in cleaned):
+        print("ValidationError: City cannot contain numbers.")
+        return None
+    return " ".join(word.capitalize() for word in cleaned.split())
