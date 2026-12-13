@@ -66,7 +66,14 @@ Student records are saved locally as JSON in `data/students.txt`. The data folde
 
 ## Testing Status
 
-Automated test cases have been added. They still need to be executed against the current downloaded project version; no passing test result is claimed yet. See [TESTING.md](TESTING.md) for the verification checklist.
+<details>
+<summary>Automated tests: 8 passed on GitHub Actions</summary>
+
+The workflow ran `python -m unittest -v` with Python 3.12 and passed all 8 automated tests. [View the successful workflow run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49086998828).
+
+</details>
+
+Manual end-to-end checks of the interactive menu and save/load workflow are still pending. See [TESTING.md](TESTING.md) for the checklist.
 
 ## Learning Outcomes
 
