@@ -65,7 +65,10 @@ def run_add_student():
             if gender is not None:
                 break
 
-        city = input("Enter City: ").strip().title()
+        while True:
+            city = validators.validate_city(input("Enter City: "))
+            if city is not None:
+                break
 
         # 4. Validated Course Check
         while True:
