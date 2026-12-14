@@ -89,7 +89,7 @@ From the project folder, run:
 python -m unittest -v
 ```
 
-The automated tests cover city validation, marks validation, result calculations, incomplete subject marks, and out-of-range marks.
+The 12 automated tests cover input validation, result calculations, adding/updating/deleting student records, and saving/loading JSON data.
 
 ## Data Storage
 
@@ -97,7 +97,7 @@ Student records are stored as JSON in `data/students.txt`. The application creat
 
 ## Testing Status
 
-- **Automated tests:** 8 tests passed on GitHub Actions using Python 3.12.
+- **Automated tests:** 12 tests passed on GitHub Actions using Python 3.12.
 - **Manual application testing:** The user confirmed that all 11 menu operations ran successfully, and that saving and loading data worked successfully.
 - See [TESTING.md](TESTING.md) for the test coverage and manual verification checklist.
 
