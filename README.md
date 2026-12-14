@@ -101,7 +101,7 @@ Student records are stored as JSON in `data/students.txt`. The application creat
 - **Manual application testing:** The user confirmed that all 11 menu operations ran successfully, and that saving and loading data worked successfully.
 - See [TESTING.md](TESTING.md) for the test coverage and manual verification checklist.
 
-[View the successful GitHub Actions run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49087108441).
+[View the successful GitHub Actions run](https://github.com/jaykumar-analyst/Student-Management-System/actions/workflows/tests.yml).
 
 ## Learning Outcomes
 
