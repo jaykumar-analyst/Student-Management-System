@@ -28,7 +28,11 @@ The automated test file is `test_student_management.py`.
 | Result calculation | Calculate total, percentage, and PASS for complete marks | Passed |
 | Result calculation | Return FAIL when any subject is below 40 | Passed |
 | Result calculation | Reject incomplete subject marks | Passed |
-| Result calculation | Reject marks outside 0–100 | Passed |\n| Student CRUD | Add a student record | Passed |\n| Student CRUD | Update a student name | Passed |\n| Student CRUD | Delete a student record | Passed |\n| Data persistence | Save and reload JSON student records | Passed |
+| Result calculation | Reject marks outside 0–100 | Passed |
+| Student CRUD | Add a student record | Passed |
+| Student CRUD | Update a student name | Passed |
+| Student CRUD | Delete a student record | Passed |
+| Data persistence | Save and reload JSON student records | Passed |
 
 **Automated result:** 12 tests passed on GitHub Actions using Python 3.12.
 
