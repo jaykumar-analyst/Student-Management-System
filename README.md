@@ -93,7 +93,7 @@ The 12 automated tests cover input validation, result calculations, adding/updat
 
 ## Data Storage
 
-Student records are stored as JSON in `data/students.txt`. The application creates the `data` directory automatically when Save Data is selected. A sample data file is included in this repository. Saving from the application writes the current student records to this file.
+Student records are stored as JSON in `data/students.txt`. The application creates the `data` directory automatically when Save Data is selected. The committed `data/students.txt` file starts with an empty JSON list (`[]`) so the repository does not publish personal-looking demo records. Saving from the application writes the current student records to this file.
 
 ## Testing Status
 
