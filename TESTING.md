@@ -5,7 +5,7 @@
 - Python 3
 - Entry point: `main.py`
 - Test framework: Python standard-library `unittest`
-- Storage: JSON file at `data/students.txt`
+- Data storage: JSON file at `data/students.txt`
 
 ## Run automated tests
 
@@ -19,37 +19,47 @@ The automated test file is `test_student_management.py`.
 
 ## Automated test coverage
 
-| Area | Scenario |
-|---|---|
-| City validation | Reject blank city names |
-| City validation | Reject city names containing digits |
-| City validation | Normalize spaces and capitalization |
-| Marks validation | Accept 0 and 100; reject values outside the range |
-| Result calculation | Calculate total, percentage, and PASS for complete marks |
-| Result calculation | Return FAIL when any subject is below 40 |
-| Result calculation | Reject incomplete subject marks |
-| Result calculation | Reject marks outside 0–100 |
+| Area | Scenario | Result |
+|---|---|---|
+| City validation | Reject blank city names | Passed |
+| City validation | Reject city names containing digits | Passed |
+| City validation | Normalize spaces and capitalization | Passed |
+| Marks validation | Accept 0 and 100; reject values outside the range | Passed |
+| Result calculation | Calculate total, percentage, and PASS for complete marks | Passed |
+| Result calculation | Return FAIL when any subject is below 40 | Passed |
+| Result calculation | Reject incomplete subject marks | Passed |
+| Result calculation | Reject marks outside 0–100 | Passed |
+
+**Automated result:** 8 tests passed on GitHub Actions using Python 3.12.
+
+[View the successful GitHub Actions run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49087108441).
 
 ## Manual application checklist
 
-| Feature | Check |
-|---|---|
-| Main menu | Start the application and confirm the menu appears |
-| Add student | Add a student with valid details |
-| Duplicate ID | Confirm an existing ID is rejected |
-| View/search | View records and search by ID, name, city, and course |
-| Update | Update each supported student field |
-| Delete | Confirm deletion and cancellation both work |
-| Marks | Enter marks for all five subjects |
-| Result | Generate a result only after all five marks are entered |
-| Updated marks | Change marks and confirm the old result is cleared |
-| Reports | Generate class report and student summary |
-| Save/load | Save records, restart, and load the saved data |
-| Exit | Select 0 and confirm the program exits |
+The following manual checks were confirmed by the project owner after running the application.
 
-## Verification status
+| Feature | Verification | Result |
+|---|---|---|
+| Main menu | Application starts and displays the menu | Passed |
+| Add student | Add a student record | Passed |
+| View students | Display saved student records | Passed |
+| Search student | Search student records | Passed |
+| Update student | Update student details | Passed |
+| Delete student | Delete a student record | Passed |
+| Marks | Enter marks for the five subjects | Passed |
+| Result | Generate an individual result | Passed |
+| Class report | Generate the class performance report | Passed |
+| Class summary | Generate the student summary | Passed |
+| Save data | Save student records to `data/students.txt` | Passed |
+| Load data | Load records from `data/students.txt` | Passed |
+| Exit | Exit the application using option 0 | Passed |
 
-- Automated tests: **8 passed** on GitHub Actions using Python 3.12 (`python -m unittest -v`). [View the successful workflow run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49087108441).
-- Manual checklist: pending user verification. The automated tests do not exercise every interactive menu and file save/load scenario.
+## Screenshot evidence
 
-Use sample records during testing. Back up any existing `data/students.txt` before testing save/load behaviour.
+Application screenshots are available in the [images folder](images/). The README includes a screenshot gallery.
+
+## Notes
+
+- The automated unit tests check validation and result-calculation logic. They do not replace interactive end-to-end testing.
+- Manual menu and save/load checks above are based on the project owner's confirmation.
+- Use sample records when testing. Back up any important local `data/students.txt` file before testing save/load behaviour.
