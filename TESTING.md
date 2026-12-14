@@ -32,7 +32,7 @@ The automated test file is `test_student_management.py`.
 
 **Automated result:** 8 tests passed on GitHub Actions using Python 3.12.
 
-[View the successful GitHub Actions run](https://github.com/jaykumar-analyst/Student-Management-System/actions/runs/49087108441).
+[View the successful GitHub Actions run](https://github.com/jaykumar-analyst/Student-Management-System/actions/workflows/tests.yml).
 
 ## Manual application checklist
 
